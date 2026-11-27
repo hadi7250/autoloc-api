@@ -5,10 +5,6 @@ import tn.esprit.autoloc.domain.Vehicule;
 
 import java.math.BigDecimal;
 
-/**
- * Responsabilite unique : verifier les regles metier d'un vehicule avant persistance.
- * Ne sauvegarde rien, ne journalise rien.
- */
 @Component
 public class VehiculeValidator {
 

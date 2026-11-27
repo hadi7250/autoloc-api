@@ -6,7 +6,7 @@ import org.springframework.stereotype.Service;
  * Etape 4 de l'atelier : nouvelle politique ajoutee SANS modifier TarificationService.
  * Demonstration du principe OCP.
  */
-@Service("ENTREPRISE")
+@Service("entreprise")
 public class TarificationEntreprise implements StrategieTarification {
 
     private static final double REDUCTION = 0.15;

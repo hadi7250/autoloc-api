@@ -2,7 +2,7 @@ package tn.esprit.autoloc.service.tarification;
 
 import org.springframework.stereotype.Service;
 
-@Service("STANDARD")
+@Service("standard")
 public class TarificationStandard implements StrategieTarification {
 
     @Override

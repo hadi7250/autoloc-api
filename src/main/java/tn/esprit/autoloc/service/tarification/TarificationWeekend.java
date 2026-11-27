@@ -2,7 +2,7 @@ package tn.esprit.autoloc.service.tarification;
 
 import org.springframework.stereotype.Service;
 
-@Service("WEEKEND")
+@Service("weekend")
 public class TarificationWeekend implements StrategieTarification {
 
     private static final double REDUCTION = 0.10;
